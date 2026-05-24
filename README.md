@@ -121,7 +121,7 @@ competition/
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/<your-username>/competition-platform.git
+git clone https://github.com/JackLin-home/competition-platform.git
 cd competition-platform
 
 # 2. 安装 PHP 依赖
@@ -230,4 +230,4 @@ AI 协同并非替代工程思维，而是将开发者从重复劳动中解放�
 
 蔺起源 · 信息管理与信息系统
 
-如有问题或建议，欢迎提交 [Issue](https://github.com/<your-username>/competition-platform/issues) 或 Pull Request。
+如有问题或建议，欢迎提交 [Issue](https://github.com/JackLin-home/competition-platform/issues) 或 Pull Request。
